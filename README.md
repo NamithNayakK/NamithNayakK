@@ -114,12 +114,6 @@ Contributed to a prototype connecting text-based emotion analysis, self-assessme
 ## GitHub activity
 
 <div align="center">
-  <a href="https://github.com/NamithNayakK#contribution-graph">
-    <img src="https://ghchart.rshah.org/0d9488/NamithNayakK" alt="GitHub contribution calendar for the past year" width="98%" />
-  </a>
-</div>
-
-<div align="center">
   <a href="https://github.com/NamithNayakK?tab=followers">
     <img src="https://img.shields.io/github/followers/NamithNayakK?style=flat-square&label=Followers&color=0f766e" alt="GitHub follower count" />
   </a>
@@ -130,7 +124,7 @@ Contributed to a prototype connecting text-based emotion analysis, self-assessme
 
 **Explore live GitHub data:** [Contribution activity](https://github.com/NamithNayakK#contribution-graph) · [Repositories](https://github.com/NamithNayakK?tab=repositories) · [Followers](https://github.com/NamithNayakK?tab=followers)
 
-<sub>The contribution calendar and follower badge use GitHub-derived data and can be cached by image providers. For authoritative, current information, use the direct GitHub links above. Removed the two GitHub README Stats cards and third-party activity graph because their public image services can fail or become rate-limited.</sub>
+<sub>The follower badge refreshes periodically. GitHub's native contribution calendar is available directly on the profile.</sub>
 
 ---
 
