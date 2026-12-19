@@ -111,29 +111,26 @@ Contributed to a prototype connecting text-based emotion analysis, self-assessme
 
 **CySeck Cybersecurity Finishing School — IISc** · 180 hours of hands-on training spanning network security, SOC operations, identity and incident response.
 
-## GitHub activity · dynamically updated
-
-<div align="center">
-  <a href="https://github.com/NamithNayakK">
-    <img src="https://github-readme-stats.vercel.app/api?username=NamithNayakK&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=transparent&title_color=0f766e&text_color=64748b&icon_color=0d9488" alt="GitHub activity summary" height="170" />
-  </a>
-  <a href="https://github.com/NamithNayakK?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NamithNayakK&layout=compact&hide_border=true&theme=transparent&title_color=0f766e&text_color=64748b&langs_count=6" alt="Languages represented in public GitHub repositories" height="170" />
-  </a>
-</div>
+## GitHub activity
 
 <div align="center">
   <a href="https://github.com/NamithNayakK#contribution-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=NamithNayakK&bg_color=ffffff00&color=64748b&line=0d9488&point=0f766e&area=true&area_color=99f6e4&hide_border=true" alt="GitHub contribution activity graph" width="98%" />
+    <img src="https://ghchart.rshah.org/0d9488/NamithNayakK" alt="GitHub contribution calendar for the past year" width="98%" />
   </a>
 </div>
 
 <div align="center">
-  <a href="https://github.com/NamithNayakK?tab=followers"><img src="https://img.shields.io/github/followers/NamithNayakK?style=flat-square&label=Followers&color=0f766e" alt="Live GitHub follower count" /></a>
-  <a href="https://github.com/NamithNayakK?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-Browse-334155?style=flat-square&logo=github" alt="Browse current public repositories" /></a>
+  <a href="https://github.com/NamithNayakK?tab=followers">
+    <img src="https://img.shields.io/github/followers/NamithNayakK?style=flat-square&label=Followers&color=0f766e" alt="GitHub follower count" />
+  </a>
+  <a href="https://github.com/NamithNayakK?tab=repositories">
+    <img src="https://img.shields.io/badge/Public%20repositories-Explore-334155?style=flat-square&logo=github" alt="Explore public repositories" />
+  </a>
 </div>
 
-<sub>GitHub statistics, repository languages, contributions and follower counts are loaded from external providers at view time and update as provider caches refresh. They are not instantaneous, and external image services may occasionally be unavailable. Private activity may not be represented.</sub>
+**Explore live GitHub data:** [Contribution activity](https://github.com/NamithNayakK#contribution-graph) · [Repositories](https://github.com/NamithNayakK?tab=repositories) · [Followers](https://github.com/NamithNayakK?tab=followers)
+
+<sub>The contribution calendar and follower badge use GitHub-derived data and can be cached by image providers. For authoritative, current information, use the direct GitHub links above. Removed the two GitHub README Stats cards and third-party activity graph because their public image services can fail or become rate-limited.</sub>
 
 ---
 
