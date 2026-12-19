@@ -1,94 +1,143 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Namith Nayak K | Backend development, full-stack projects and security">
-  <br>
-  <a href="https://namithnayakk.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0D6370?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/namith-nayak/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:namithnayak.k@gmail.com"><img src="https://img.shields.io/badge/Email-3C4E66?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <img src="./assets/profile-banner.svg" alt="Namith Nayak K — Software Engineering, Cybersecurity and Applied AI" width="100%" />
+
+  <br />
+
+  <p><strong>Computer Science Engineer · Backend & Full-Stack Development · Application Security · Applied AI</strong></p>
+  <p>Building reliable software, accessible products, and security-focused tools.</p>
+
+  <a href="https://namithnayakk.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit%20Website-0F766E?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/namith-nayak/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:namithnayak.k@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get%20in%20touch-334155?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://github.com/NamithNayakK?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Explore%20projects-111827?style=for-the-badge&logo=github&logoColor=white"></a>
 </div>
+
+---
 
 ## About me
 
-I’m a final-year B.E. Computer Science and Engineering student at **Global Academy of Technology, Bengaluru**. I build backend APIs and full-stack tools that turn manual work into software. I’m especially interested in application security, reliable integrations, and using machine learning where it helps people make a decision.
+I'm a final-year **B.E. Computer Science & Engineering** student at **Global Academy of Technology, Bengaluru**. I turn practical problems into maintainable APIs, full-stack applications and automation. My interests meet at **software engineering, cybersecurity and applied machine learning**.
 
-**Engineering focus:** Reliable APIs and storage · Full-stack workflows · Defensive security and applied ML
+- **Currently focused on:** Backend engineering, secure application design, practical AI integrations and sharpening my problem-solving skills.
+- **What I bring:** REST API development, databases and S3-compatible storage, web security fundamentals, and hands-on project delivery.
+- **Open to:** Software development and cybersecurity opportunities, technical collaboration and interesting engineering problems.
 
-## Featured projects
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>Cloud-Based Resume Analyzer</h3>
-<p><b>Document analysis</b></p>
-<p>Turns a résumé and job description into a skills-gap report and role suggestions. I built the upload and analysis workflow with an Express API, a Flask NLP service, and MinIO storage.</p>
-<p><img src="https://img.shields.io/badge/Express-0D6370?style=flat-square" alt="Express"> <img src="https://img.shields.io/badge/Flask-24496C?style=flat-square" alt="Flask"> <img src="https://img.shields.io/badge/MinIO-42566D?style=flat-square" alt="MinIO"></p>
-<p><a href="https://github.com/NamithNayakK/Cloud-based-Resume-analyzer">View repository →</a></p>
+
+### [Hybrid AI Vulnerability Analyzer](https://github.com/NamithNayakK/Hybrid-AI-Vulnerability-analyzer-)
+**Application security · Machine learning**
+
+A defensive code-analysis prototype combining CodeBERT representations, machine-learning classification and security-focused findings to support code review.
+
+`Python` `FastAPI` `React` `CodeBERT` `Random Forest`
+
+[Explore project](https://github.com/NamithNayakK/Hybrid-AI-Vulnerability-analyzer-)
+
 </td>
 <td width="50%" valign="top">
-<h3>Hybrid AI Vulnerability Analyzer</h3>
-<p><b>Defensive code review</b></p>
-<p>Combines rule-based checks, CodeBERT embeddings, and a Random Forest to flag code for human review. I built a FastAPI and React prototype to display the findings.</p>
-<p><img src="https://img.shields.io/badge/FastAPI-0D6370?style=flat-square" alt="FastAPI"> <img src="https://img.shields.io/badge/React-24496C?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/CodeBERT-42566D?style=flat-square" alt="CodeBERT"></p>
-<p><a href="https://github.com/NamithNayakK/Hybrid-AI-Vulnerability-analyzer-">View repository →</a></p>
+
+### [Cloud-Based Resume Analyzer](https://github.com/NamithNayakK/Cloud-based-Resume-analyzer)
+**Document intelligence · Full stack**
+
+Processes resumes and job descriptions to help surface matching skills and gaps, with an API-driven analysis and object-storage workflow.
+
+`Express` `Flask` `NLP` `MinIO`
+
+[Explore project](https://github.com/NamithNayakK/Cloud-based-Resume-analyzer)
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>Healthly</h3>
-<p><b>Mental wellness prototype</b></p>
-<p>I worked on DistilBERT-based emotion analysis and on connecting self-assessment results to a consultation workflow.</p>
-<p><img src="https://img.shields.io/badge/FastAPI-0D6370?style=flat-square" alt="FastAPI"> <img src="https://img.shields.io/badge/React-24496C?style=flat-square" alt="React"> <img src="https://img.shields.io/badge/DistilBERT-42566D?style=flat-square" alt="DistilBERT"></p>
-<p><a href="https://github.com/NamithNayakK/Heathly-">View repository →</a></p>
+
+### [RFQ & CAD Workflow](https://github.com/NamithNayakK/RFQ-cmti)
+**Industrial software · Backend engineering**
+
+Worked on industrial quotation workflows, CAD-file handling, 3D visualization, and backend integrations during my CMTI internship.
+
+`Python` `REST APIs` `PostgreSQL` `MinIO`
+
+[Explore project](https://github.com/NamithNayakK/RFQ-cmti)
+
 </td>
 <td width="50%" valign="top">
-<h3>SAMVAAD</h3>
-<p><b>Indian Sign Language accessibility</b></p>
-<p>I worked on short ISL learning modules designed for offline access. Our team was runner-up at the Yi YUVA Future 6.0 Bengaluru final.</p>
-<p><img src="https://img.shields.io/badge/ISL-0D6370?style=flat-square" alt="ISL"> <img src="https://img.shields.io/badge/Offline%20learning-24496C?style=flat-square" alt="Offline learning"></p>
+
+### [Healthly](https://github.com/NamithNayakK/Heathly-)
+**Applied AI · Wellness prototype**
+
+Contributed to a prototype connecting text-based emotion analysis, self-assessment, and a consultation-oriented workflow.
+
+`React` `FastAPI` `DistilBERT`
+
+[Explore project](https://github.com/NamithNayakK/Heathly-)
+
 </td>
 </tr>
 </table>
 
-## Experience
+**Additional work:** SAMVAAD — offline-friendly Indian Sign Language learning modules; team runner-up at the Yi YUVA Future 6.0 Bengaluru final.
 
-### Central Manufacturing Technology Institute (CMTI) · Software Development Intern
+## Technology stack
 
-- Developed Python REST APIs for an industrial quotation management system. The workflow lets buyers submit CAD files and manufacturers review requests and return quotes.
-- Integrated **MinIO** (S3-compatible storage) for CAD files and **PostgreSQL** for application records. Tested and debugged the API and storage integrations.
-- Integrated an **OpenCascade** 3D view and worked on automatic quotation for industrial parts.
+<table>
+<tr><th align="left">Area</th><th align="left">Tools & technologies</th></tr>
+<tr><td><strong>Languages</strong></td><td>Python · Java · C · JavaScript · SQL</td></tr>
+<tr><td><strong>Backend & databases</strong></td><td>FastAPI · Flask · Express · REST APIs · PostgreSQL · MinIO / S3-compatible storage</td></tr>
+<tr><td><strong>Frontend & development</strong></td><td>React · HTML/CSS · Git · GitHub · Docker · Linux</td></tr>
+<tr><td><strong>Security</strong></td><td>OWASP Top 10 · Burp Suite · Nmap · Wireshark · Vulnerability Assessment</td></tr>
+<tr><td><strong>AI / ML</strong></td><td>scikit-learn · CodeBERT · DistilBERT · Random Forest · XGBoost</td></tr>
+</table>
 
-### ApexPlanet Software · Cybersecurity Intern
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,fastapi,flask,express,postgres,react,docker,git,linux&perline=12&theme=dark" alt="Programming, backend, frontend and engineering tools" />
+</div>
 
-- Practiced web application security assessment in training environments, focusing on OWASP Top 10 risks and documenting findings.
+## Experience & leadership
 
-## Technical skills
+**Software Development Intern — Central Manufacturing Technology Institute (CMTI)**
+- Built and tested Python REST API integrations for an industrial quotation system.
+- Worked with PostgreSQL, MinIO/S3-compatible CAD-file storage, and OpenCascade-powered 3D visualization.
 
-**Backend & data**  
-<img src="https://skillicons.dev/icons?i=python,fastapi,flask,express,postgres&amp;theme=dark" alt="Python, FastAPI, Flask, Express, and PostgreSQL" height="42">  
-REST APIs · SQL · S3-compatible storage with MinIO
+**Cybersecurity Intern — ApexPlanet Software**
+- Practiced security testing and vulnerability assessment in learning environments, with an emphasis on OWASP Top 10 issues and reporting.
 
-**Frontend & tooling**  
-<img src="https://skillicons.dev/icons?i=react,js,docker,git,linux&amp;theme=dark" alt="React, JavaScript, Docker, Git, and Linux" height="42">  
-HTML/CSS · Java · C
+**Vice-Chair — GAT ACM Student Chapter** · Helped organize technical workshops, competitions and a hackathon.
 
-**Security & ML**  
-Burp Suite · Wireshark · CodeBERT · scikit-learn
+**President — Secure Tech Student Forum** · Contributed to security learning activities and delivered networking fundamentals at Cyber Drishti.
 
-## Leadership and training
+**CySeck Cybersecurity Finishing School — IISc** · 180 hours of hands-on training spanning network security, SOC operations, identity and incident response.
 
-- **Vice-Chair, GAT ACM Student Chapter:** Helped organize workshops, student competitions, and a hackathon.
-- **President, Secure Tech Student Forum:** Helped run student cybersecurity activities and taught OSI and TCP/IP fundamentals at the Cyber Drishti workshop.
-- **CySeck Cybersecurity Finishing School, IISc:** Completed 180 hours of training in network security, SOC operations, identity, and incident response.
+## GitHub activity · dynamically updated
 
-## GitHub activity
+<div align="center">
+  <a href="https://github.com/NamithNayakK">
+    <img src="https://github-readme-stats.vercel.app/api?username=NamithNayakK&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=transparent&title_color=0f766e&text_color=64748b&icon_color=0d9488" alt="GitHub activity summary" height="170" />
+  </a>
+  <a href="https://github.com/NamithNayakK?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NamithNayakK&layout=compact&hide_border=true&theme=transparent&title_color=0f766e&text_color=64748b&langs_count=6" alt="Languages represented in public GitHub repositories" height="170" />
+  </a>
+</div>
 
-**Last 31 days**
+<div align="center">
+  <a href="https://github.com/NamithNayakK#contribution-graph">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=NamithNayakK&bg_color=ffffff00&color=64748b&line=0d9488&point=0f766e&area=true&area_color=99f6e4&hide_border=true" alt="GitHub contribution activity graph" width="98%" />
+  </a>
+</div>
 
-[![Chart of Namith’s GitHub contributions over the past 31 days. Select to view GitHub’s native contribution calendar.](https://grag.rodriaum.com/graph?username=NamithNayakK&theme=github-dark&area=true&hide_border=true)](https://github.com/NamithNayakK#contribution-graph)
+<div align="center">
+  <a href="https://github.com/NamithNayakK?tab=followers"><img src="https://img.shields.io/github/followers/NamithNayakK?style=flat-square&label=Followers&color=0f766e" alt="Live GitHub follower count" /></a>
+  <a href="https://github.com/NamithNayakK?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-Browse-334155?style=flat-square&logo=github" alt="Browse current public repositories" /></a>
+</div>
 
-**Past year at a glance**
+<sub>GitHub statistics, repository languages, contributions and follower counts are loaded from external providers at view time and update as provider caches refresh. They are not instantaneous, and external image services may occasionally be unavailable. Private activity may not be represented.</sub>
 
-[![GitHub contribution calendar for the past year](https://ghchart.rshah.org/159b91/NamithNayakK)](https://github.com/NamithNayakK#contribution-graph)
+---
 
-[![GitHub followers](https://img.shields.io/github/followers/NamithNayakK?style=flat-square&label=Followers)](https://github.com/NamithNayakK?tab=followers) · [View the contribution calendar](https://github.com/NamithNayakK#contribution-graph)
-
-<sub>The charts and follower count refresh from GitHub data. Cached images may take time to update.</sub>
+<div align="center">
+  <strong>Interested in working together?</strong><br />
+  Take a look at my <a href="https://namithnayakk.vercel.app/">portfolio</a>, explore my <a href="https://github.com/NamithNayakK?tab=repositories">repositories</a>, or <a href="mailto:namithnayak.k@gmail.com">get in touch</a>.
+</div>
