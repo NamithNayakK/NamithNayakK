@@ -2,22 +2,54 @@
 
 [**Portfolio**](https://namithnayakk.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/namith-nayak/) · [**Email**](mailto:namithnayak.k@gmail.com)
 
-I’m a final-year Computer Science and Engineering student at Global Academy of Technology, Bengaluru. I build web applications and backend APIs, with an interest in application security and practical uses of machine learning.
+## About me
 
-At **CMTI**, I developed Python REST APIs for an industrial quotation workflow, integrated MinIO object storage, and tested and debugged API integrations. I also help run student workshops and competitions as Vice-Chair of the GAT ACM Student Chapter.
+I’m a final-year B.E. Computer Science and Engineering student at **Global Academy of Technology, Bengaluru**. I build backend APIs and full-stack tools that turn manual work into software. I’m especially interested in application security, reliable integrations, and using machine learning where it helps people make a decision.
 
-## Selected work
+## Experience
 
-| Project | What it does |
+### Central Manufacturing Technology Institute (CMTI) · Software Development Intern
+
+- Developed Python REST APIs for an industrial quotation management system. The workflow lets buyers submit CAD files and manufacturers review requests and return quotes.
+- Integrated **MinIO** (S3-compatible storage) for CAD files and **PostgreSQL** for application records. Tested and debugged the API and storage integrations.
+- Integrated an **OpenCascade** 3D view and worked on automatic quotation for industrial parts.
+
+### ApexPlanet Software · Cybersecurity Intern
+
+- Practiced web application security assessment in training environments, focusing on OWASP Top 10 risks and documenting findings.
+
+## Selected projects
+
+### [Cloud-Based Resume Analyzer](https://github.com/NamithNayakK/Cloud-based-Resume-analyzer)
+
+Built a workflow that takes a résumé and job description, extracts the text, and returns role suggestions and skill gaps. An **Express** API handles uploads and storage; a **Python/Flask** NLP service handles text analysis; **MinIO** stores uploaded files.
+
+### [Hybrid AI Vulnerability Analyzer](https://github.com/NamithNayakK/Hybrid-AI-Vulnerability-analyzer-)
+
+Built a defensive code-review prototype that combines rule-based checks with **CodeBERT** embeddings and a **Random Forest** classifier. A **FastAPI** backend and **React** interface surface flagged code for human review.
+
+### [Healthly](https://github.com/NamithNayakK/Heathly-)
+
+Contributed to a full-stack mental wellness prototype with a self-assessment workflow and an option to connect with a professional. Worked on emotion analysis using **DistilBERT** and on connecting risk-screening results to the consultation workflow.
+
+### SAMVAAD · Indian Sign Language accessibility prototype
+
+Worked on learning modules for a team prototype that combines short **Indian Sign Language (ISL)** lessons with offline access. Our team was **runner-up at the Yi YUVA Future 6.0 Bengaluru final**.
+
+## Technical skills
+
+| Area | Tools and technologies |
 | --- | --- |
-| [Cloud-Based Resume Analyzer](https://github.com/NamithNayakK/Cloud-based-Resume-analyzer) | Compares résumés with job descriptions and suggests roles and skills to focus on. The app uses an Express API, a Python NLP service, and MinIO storage. |
-| [Hybrid AI Vulnerability Analyzer](https://github.com/NamithNayakK/Hybrid-AI-Vulnerability-analyzer-) | A research prototype that combines CodeBERT embeddings with a Random Forest to flag potentially vulnerable code for review. |
+| Languages | Python, Java, C, JavaScript, SQL |
+| Backend and data | FastAPI, Flask, Express, REST APIs, PostgreSQL, MinIO |
+| Frontend and tooling | React, HTML/CSS, Git, Linux, Docker |
+| Security and ML | Burp Suite, Wireshark, CodeBERT, scikit-learn |
 
-## Tools I work with
+## Leadership and training
 
-**Backend & data:** Python, FastAPI, REST APIs, PostgreSQL, MinIO  
-**Web & tooling:** JavaScript, React, Git, Linux  
-**Security & ML:** Wireshark, application security, CodeBERT, scikit-learn
+- **Vice-Chair, GAT ACM Student Chapter:** Helped organize workshops, student competitions, and a hackathon.
+- **President, Secure Tech Student Forum:** Helped run student cybersecurity activities and taught OSI and TCP/IP fundamentals at the Cyber Drishti workshop.
+- **CySeck Cybersecurity Finishing School, IISc:** Completed 180 hours of training in network security, SOC operations, identity, and incident response.
 
 ## GitHub activity
 
