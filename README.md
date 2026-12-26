@@ -1,39 +1,59 @@
-<h1 align="center">Namith Nayak K</h1>
-<p align="center"><strong>Application security &nbsp;·&nbsp; Python backend development &nbsp;·&nbsp; Applied ML</strong></p>
+<img width="100%" src="./assets/namith-orbit.svg" alt="Namith Nayak K — Cybersecurity, Backend Engineering and Applied AI · Bengaluru">
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/namith-nayak">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:namithnayak.k@gmail.com">Email</a> &nbsp; / &nbsp;
-  <a href="https://github.com/NamithNayakK?tab=repositories">Repositories</a>
+  <a href="https://www.linkedin.com/in/namith-nayak"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-155BC0?style=for-the-badge"/></a>
+  <a href="mailto:namithnayak.k@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email-173353?style=for-the-badge&amp;logo=gmail&amp;logoColor=56f5dc"/></a>
+  <a href="https://github.com/NamithNayakK?tab=repositories"><img alt="Browse repositories" src="https://img.shields.io/badge/Repositories-333678?style=for-the-badge&amp;logo=github"/></a>
 </p>
 
-I'm a final-year Computer Science and Engineering student at **Global Academy of Technology, Bengaluru**, graduating in 2027. I build Python APIs and explore how machine learning can help developers review code.
+## 👋 Hey, I'm Namith
 
-At **CMTI**, I worked on a quotation system for manufacturers. I built REST APIs and connected them to MinIO so buyers could upload CAD files and manufacturers could retrieve them through time-limited links.
+I'm a final-year **Computer Science and Engineering** student at Global Academy of Technology, Bengaluru, graduating in 2027. I write **Python and Java**, build backend services and explore how machine learning can help developers spot security issues.
 
-## Selected projects
+- 💼 **CMTI Bengaluru** · During my software development internship, I used **FastAPI** to build REST APIs for a request for quotation (RFQ) system. I integrated MinIO for CAD file storage and used presigned URLs for temporary file access.
+- 🛡️ **CySecK at IISc Bengaluru** · I trained in network security, threat modelling and incident response.
+- 🎙️ **On campus** · I lead the Secure Tech Student Forum and serve as vice-chair of the GAT ACM Student Chapter.
 
-| Project | What to look for |
-| :--- | :--- |
-| [**Hybrid AI Vulnerability Analyzer**](https://github.com/NamithNayakK/Hybrid-AI-Vulnerability-analyzer-) | Combines rule-based checks with an optional CodeBERT and Random Forest model. Reports include severity and confidence so developers can prioritize findings. |
-| [**CAD Quotation Manager**](https://github.com/NamithNayakK/RFQ-cmti) | Tracks a request from CAD upload through quote approval to the production queue. Stores files in MinIO and their metadata in PostgreSQL. |
-| [**Healthly**](https://github.com/NamithNayakK/Heathly-) | Connects a React wellness dashboard to FastAPI. Uses DistilBERT for emotion analysis and n8n to schedule check-ins. |
-| [**Cloud Resume Analyzer**](https://github.com/NamithNayakK/Cloud-based-Resume-analyzer) | Routes uploaded resumes from Express to a Flask NLP service that compares them with job descriptions and highlights missing skills. |
+<h2 align="center">Languages &amp; tools</h2>
 
-## Security and community
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,fastapi,react&amp;theme=dark" alt="Python, Java, C, JavaScript, FastAPI, React"/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,redis,docker,git,linux,sklearn&amp;theme=dark" alt="PostgreSQL, Redis, Docker, Git, Linux, scikit-learn"/>
+</p>
+<p align="center"><strong>Security lab</strong> &nbsp; Wireshark · Burp Suite · OWASP ZAP · Kali Linux</p>
 
-- **CySecK Cybersecurity Finishing School** at IISc Bengaluru · Hands-on training in network security, threat modelling and incident response.
-- **Secure Tech Student Forum** · As president, I led a hands-on networking workshop for junior students.
-- **GAT ACM Student Chapter** · As vice-chair, I helped organize a campus hackathon.
+## ⚡ Featured builds
 
-## Tools I use
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>📐 <a href="https://github.com/NamithNayakK/RFQ-cmti">RFQ &amp; CAD Manager</a></h3>
+<p>Buyers upload CAD files and review quotes. Manufacturers can move accepted quotes into a production queue.</p>
+<code>FastAPI</code> <code>PostgreSQL</code> <code>MinIO</code>
+</td>
+<td width="50%" valign="top">
+<h3>🛡️ <a href="https://github.com/NamithNayakK/Hybrid-AI-Vulnerability-analyzer-">Hybrid AI Code Analyzer</a></h3>
+<p>Combines rule-based checks with an optional ML model to flag potential vulnerabilities and report severity and confidence.</p>
+<code>Python</code> <code>CodeBERT</code> <code>Random Forest</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>🌿 <a href="https://github.com/NamithNayakK/Heathly-">Healthly</a></h3>
+<p>A mental wellness platform with emotion analysis, scheduled check-ins and video consultations.</p>
+<code>React</code> <code>DistilBERT</code> <code>n8n</code>
+</td>
+<td valign="top">
+<h3>📄 <a href="https://github.com/NamithNayakK/Cloud-based-Resume-analyzer">Cloud Resume Analyzer</a></h3>
+<p>Compares resumes with job descriptions, highlights missing skills and suggests roles to explore.</p>
+<code>Flask</code> <code>Express</code> <code>NLP</code>
+</td>
+</tr>
+</table>
 
-**Development** &nbsp; Python · FastAPI · SQLAlchemy · PostgreSQL · React · Docker  
-**Security** &nbsp; Linux · Wireshark · Burp Suite · OWASP ZAP  
-**Machine learning** &nbsp; scikit-learn · XGBoost · Hugging Face Transformers
+## 📈 GitHub activity
 
-## GitHub activity
-
-[![Namith's recent GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=NamithNayakK&bg_color=0d1117&color=93c5fd&line=2dd4bf&point=f0fdfa&area=true&area_color=115e59&hide_border=true&hide_title=true)](https://github.com/NamithNayakK?tab=overview)
+[![Namith's recent GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=NamithNayakK&bg_color=0b1938&color=93c5fd&line=56f5dc&point=f0fdfa&area=true&area_color=115e59&hide_border=true&hide_title=true)](https://github.com/NamithNayakK?tab=overview)
 
 <details>
 <summary>GitHub stats and language breakdown</summary>
